@@ -1,0 +1,224 @@
+{
+  "filename": "Gemini_Generated_Image_41ykp141ykp141yk.png",
+  "width": 2048,
+  "height": 2048,
+  "frames": [
+    {
+      "id": "frame_1",
+      "name": "sprite_001",
+      "x": 213,
+      "y": 100,
+      "width": 297,
+      "height": 408
+    },
+    {
+      "id": "frame_2",
+      "name": "sprite_002",
+      "x": 837,
+      "y": 100,
+      "width": 413,
+      "height": 407
+    },
+    {
+      "id": "frame_3",
+      "name": "sprite_003",
+      "x": 1414,
+      "y": 100,
+      "width": 423,
+      "height": 407
+    },
+    {
+      "id": "frame_4",
+      "name": "sprite_004",
+      "x": 1724,
+      "y": 122,
+      "width": 11,
+      "height": 13
+    },
+    {
+      "id": "frame_5",
+      "name": "sprite_005",
+      "x": 1436,
+      "y": 575,
+      "width": 451,
+      "height": 449
+    },
+    {
+      "id": "frame_6",
+      "name": "sprite_006",
+      "x": 212,
+      "y": 617,
+      "width": 432,
+      "height": 406
+    },
+    {
+      "id": "frame_7",
+      "name": "sprite_007",
+      "x": 525,
+      "y": 627,
+      "width": 24,
+      "height": 22
+    },
+    {
+      "id": "frame_8",
+      "name": "sprite_008",
+      "x": 833,
+      "y": 603,
+      "width": 396,
+      "height": 420
+    },
+    {
+      "id": "frame_9",
+      "name": "sprite_009",
+      "x": 1812,
+      "y": 614,
+      "width": 24,
+      "height": 32
+    },
+    {
+      "id": "frame_10",
+      "name": "sprite_010",
+      "x": 1106,
+      "y": 778,
+      "width": 23,
+      "height": 13
+    },
+    {
+      "id": "frame_11",
+      "name": "sprite_011",
+      "x": 1673,
+      "y": 811,
+      "width": 31,
+      "height": 27
+    },
+    {
+      "id": "frame_12",
+      "name": "sprite_012",
+      "x": 164,
+      "y": 1098,
+      "width": 297,
+      "height": 435
+    },
+    {
+      "id": "frame_13",
+      "name": "sprite_013",
+      "x": 582,
+      "y": 1098,
+      "width": 418,
+      "height": 435
+    },
+    {
+      "id": "frame_14",
+      "name": "sprite_014",
+      "x": 1029,
+      "y": 1102,
+      "width": 481,
+      "height": 432
+    },
+    {
+      "id": "frame_15",
+      "name": "sprite_015",
+      "x": 1567,
+      "y": 1117,
+      "width": 306,
+      "height": 416
+    },
+    {
+      "id": "frame_16",
+      "name": "sprite_016",
+      "x": 1240,
+      "y": 1418,
+      "width": 8,
+      "height": 8
+    },
+    {
+      "id": "frame_17",
+      "name": "sprite_017",
+      "x": 789,
+      "y": 1557,
+      "width": 465,
+      "height": 483
+    },
+    {
+      "id": "frame_18",
+      "name": "sprite_018",
+      "x": 1046,
+      "y": 1564,
+      "width": 42,
+      "height": 22
+    },
+    {
+      "id": "frame_19",
+      "name": "sprite_019",
+      "x": 1160,
+      "y": 1574,
+      "width": 11,
+      "height": 12
+    },
+    {
+      "id": "frame_20",
+      "name": "sprite_020",
+      "x": 117,
+      "y": 1619,
+      "width": 310,
+      "height": 426
+    },
+    {
+      "id": "frame_21",
+      "name": "sprite_021",
+      "x": 992,
+      "y": 1607,
+      "width": 17,
+      "height": 8
+    },
+    {
+      "id": "frame_22",
+      "name": "sprite_022",
+      "x": 1049,
+      "y": 1626,
+      "width": 21,
+      "height": 15
+    },
+    {
+      "id": "frame_23",
+      "name": "sprite_023",
+      "x": 1549,
+      "y": 1618,
+      "width": 304,
+      "height": 430
+    },
+    {
+      "id": "frame_24",
+      "name": "sprite_024",
+      "x": 1050,
+      "y": 1813,
+      "width": 21,
+      "height": 17
+    },
+    {
+      "id": "frame_25",
+      "name": "sprite_025",
+      "x": 1023,
+      "y": 1873,
+      "width": 30,
+      "height": 20
+    },
+    {
+      "id": "frame_26",
+      "name": "sprite_026",
+      "x": 1888,
+      "y": 1888,
+      "width": 96,
+      "height": 96
+    },
+    {
+      "id": "frame_27",
+      "name": "sprite_027",
+      "x": 1140,
+      "y": 1902,
+      "width": 24,
+      "height": 31
+    }
+  ],
+  "detectedAt": "2026-01-03T14:50:37.927Z"
+}
